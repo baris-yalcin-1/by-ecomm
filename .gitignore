@@ -1,0 +1,51 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Gradle
+.gradle/
+build/
+**/build/
+out/
+
+# Java and JVM
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Test and coverage outputs
+coverage/
+
+# Environment and local overrides
+.env
+.env.*
+!.env.example
+local.properties
+
+# Application runtime files
+tmp/
+temp/
+*.pid
+*.seed
